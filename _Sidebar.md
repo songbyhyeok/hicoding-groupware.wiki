@@ -20,7 +20,6 @@
 ![image17](https://github.com/songbyhyeok/2023-HicodingGroupware/assets/63230518/3523e0f4-e5c2-4d5f-aec3-1b76b522402f)
 
 ## 플로우 차트
-
 <img width="500" alt="Untitled (1)" src="https://github.com/user-attachments/assets/793ad961-9ad4-4a30-bd70-007c0d55ac2e">
 
 ## API 문서
